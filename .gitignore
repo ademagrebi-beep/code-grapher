@@ -1,0 +1,30 @@
+# Environment variables and secrets (NEVER commit .env)
+.env
+.env.*
+!.env.example
+
+# Python bytecode & packaging
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+build/
+dist/
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+
+# Test, coverage & typechecker caches
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Local SQLite vector stores & exported Cypher dumps
+*.sqlite3
+*.db
+*.cypher

@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "code-indexer"
+version = "0.7.0"
+description = "Multilingual Code-Understanding GraphRAG Engine (AST/Lexical Chunker, Neo4j Property Graph, BM25F Keyword, Semantic Vector, Hybrid RRF Orchestrator & Hosted LLM Answer Generator)"
+requires-python = ">=3.9"
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["pytest>=7"]
+neo4j = ["neo4j>=5.0"]
+embeddings = ["numpy>=1.24", "sentence-transformers>=2.2"]
+llm = ["python-dotenv>=1.0"]
+web = ["fastapi>=0.92", "uvicorn>=0.17", "streamlit>=1.28"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
